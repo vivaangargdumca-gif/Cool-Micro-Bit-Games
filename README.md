@@ -1,2 +1,3 @@
 # Cool-Micro-Bit-Games
-GAmes for car ride some are not by me 
+I MADE FOR MICRO BIT RETRO ARCADE SHILE V1
+GAmes for long car ride some are not by me 
